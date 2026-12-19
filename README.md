@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi there, I'm Naga Lakshmi 👋
 
-<!--
-**nagalakshmichimaladinne/nagalakshmichimaladinne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE Student | Aspiring Frontend Developer
 
-Here are some ideas to get you started:
+I am a B.Tech Computer Science student at QIS College of Engineering and Technology, Ongole.
+I am currently learning Frontend Development and building my skills in HTML, CSS, JavaScript and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- HTML5, CSS
+- JavaScript
+- react
+- Python
+  
+
+## 🏆 Achievement
+- Won 1st Prize at National Level Prototype Challenge, RupaJna 2026, Guntur
+- Project: Sustainable Autonomous Irrigation System
+- Team: QIS Smart Irrigators
+- Received Young Student Entrepreneur Award at JNTUK, Kakinada
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/chimaladinne-naga-lakshmi-7a1936376
+
+✨ "Learning, building and growing one step at a time."
